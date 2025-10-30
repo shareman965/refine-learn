@@ -1,0 +1,35 @@
+{
+  "acceptUrl": "https://staging.prioont.com/nl/sell/offer-confirmation?offerId=93a40b88-4bcc-4bf9-85fa-4ebc6cdc09d2&authToken=alreadyAccepted&operation=accept&_vercel_share=qOphg6hPi2hu87SABqx8gveGTXP4DAts",
+  "declineUrl": "https://staging.prioont.com/nl/sell/offer-confirmation?offerId=93a40b88-4bcc-4bf9-85fa-4ebc6cdc09d2&authToken=alreadyAccepted&operation=decline&_vercel_share=qOphg6hPi2hu87SABqx8gveGTXP4DAts",
+  "item": {
+    "name": "iPhone SE3 (2022)",
+    "attributes": ["256 GB"],
+    "answers": [
+      "Batterijcapaciteit: 90% of meer",
+      "Conditie: Het product ziet eruit alsof het net uit de verpakking is gehaald."
+    ],
+    "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+    "type": "Snel Betaald",
+    "initialPrice":"€400.00",
+    "price": "€419.00",
+    "isFunctional": true,
+    "notes" : "Zware gebruikerssporen op de achterkant"
+  },
+  "paymentPeriodC2b": "3-5 werkdagen",
+  "paymentPeriodC2c": "14 werkdagen",
+  "paymentPeriodDonation": "14 werkdagen",
+  "saleNumber": "V230829945853",
+  "expirationDate": "5 okt 2024",
+  "inspectionDate": "5 feb 2024",
+  "shippingFirstName": "John",
+  "iban": "NL91ABNA0417164300",
+  "charityName": "Stichting Leergeld",
+  "paymentPeriod": "3-5 werkdagen",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

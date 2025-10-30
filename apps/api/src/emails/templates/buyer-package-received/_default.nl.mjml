@@ -1,0 +1,207 @@
+<mjml lang="nl">
+  <mj-head>
+    <mj-title>Hoe was jouw ervaring met Prioont?</mj-title>
+    <mj-preview>Als het goed is heb je je bestelling binnen.</mj-preview>
+    <mj-font name="DM Sans" href="https://fonts.googleapis.com/css?family=DM%20Sans" />
+    <mj-attributes>
+      <mj-text font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="#F7F7F7"></mj-section>
+      <mj-wrapper background-color="#F7F7F7"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="140px" height="27px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont"></mj-image>
+        <mj-text font-size="16px" align="center" font-weight="400" padding-top="0" padding-bottom="14px">Formerly known as Valyuu</mj-text>
+        <mj-text font-size="24px" align="center" font-weight="600" padding-top="24px" padding-bottom="14px"
+          >Hoe was jouw ervaring met Prioont?</mj-text
+        >
+        <mj-text font-size="18px" align="center" font-weight="600">Als het goed is heb je je bestelling binnen</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hey {{firstName}},</mj-text>
+        <mj-text>Jouw bestelling is als het goed is aangekomen. We hopen dat je er blij mee bent!</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text>
+          <strong>Heb je even?</strong><br />
+          Zou je een korte vragenlijst willen invullen zodat wij onze service kunnen verbeteren? Dat zouden we erg lief
+          vinden.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding: 0 20px">
+            <div style="background-color: white; border-radius: 8px; text-align: center; padding: 16px">
+              <img style="width: 80px; height: 80px; display: inline-block" src="{{{imagePrefix}}}/survey.png" />
+              <div
+                style="
+                  display: block;
+                  margin-top: 16px;
+                  font-weight: 600;
+                  font-size: 16px;
+                  line-height: 16px;
+                  max-width: 300px;
+                  margin-left: auto;
+                  margin-right: auto;
+                "
+              >
+                Hoe waarschijnlijk is het dat je Prioont gaat aanbevelen aan vrienden of familie?
+              </div>
+              <div style="font-size: 12px; line-height: 16px; color: #3232fb; margin: 4px 0" class="nobreak">
+                <span style="margin: 0 6px">0 -&#62; Zeer onwaarschijnlijk</span
+                ><span style="margin: 0 6px">10 -&#62; Zeer waarschijnlijk</span>
+              </div>
+              <table
+                style="
+                  width: 100%;
+                  
+                  border-spacing: 4px;
+                  font-size: 14px;
+                  line-height: 36px;
+                  vertical-align: middle;
+                "
+              >
+                <tr>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=0&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">0</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=1&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">1</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=2&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">2</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=3&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">3</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=4&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">4</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=5&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">5</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=6&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">6</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=7&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">7</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=8&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">8</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=9&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">9</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #3232fb; background-color: #ede9ff; border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/ReiFXqZ4?typeform-medium=embed-email#answers-06539296bd53bf54=10&order_number={{orderNumber}}"
+                      style="display: inline-block; width: 100%; height: 100%; color: #3232fb; text-decoration: none">10</a>
+                  </td>
+                </tr>
+              </table>
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text>Bedankt voor je hulp in de strijd tegen e-waste.</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#3232FB">Team Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-column padding="0" padding-bottom="32px">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> reviews</span
+              >
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image
+          href="https://prioont.com"
+          title="Prioont"
+          width="100px"
+          height="19px"
+          src="{{{imagePrefix}}}/prioont-logo.png"
+          alt="Prioont"
+          padding-bottom="0"
+        ></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">© {{year}} Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

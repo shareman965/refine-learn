@@ -1,0 +1,129 @@
+<mjml lang="en">
+  <mj-head>
+    <mj-title>Your package has arrived (Sale number {{saleNumber}})</mj-title>
+    <mj-preview>Just pack it up and send it our way now.</mj-preview>
+    <mj-font name="Helvetica" href="https://fonts.googleapis.com/css?family=Helvetica" />
+    <mj-font name="Anton" href="https://fonts.googleapis.com/css?family=Anton" />
+    <mj-attributes>
+      <mj-text font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="white"></mj-section>
+      <mj-wrapper background-color="#F7F7F7"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://valyuu.com" title="Valyuu" width="90px" height="30px" src="{{{imagePrefix}}}/valyuu-logo.png" alt="Valyuu"></mj-image>
+        <mj-text font-family="Anton, Helvetica" font-size="24px" align="center" font-weight="600" padding-top="30px" padding-bottom="8px">Your package has arrived</mj-text>
+        <mj-text font-size="18px" align="center" font-weight="600">Sale number {{saleNumber}}</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hi {{firstName}},</mj-text>
+        <mj-text>We've received your package! Our experts will inspect your trade-in device(s) shortly.</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-raw>
+        <span style="padding-left: 20px; padding-right: 20px; display: inline-block">
+          <img style="width: 100%; border-radius: 8px" src="{{{imagePrefix}}}/received.png" />
+        </span>
+      </mj-raw>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">What's next?</mj-text>
+        <mj-text>
+          If the device matches the condition you submitted, payment will be processed based on your chosen method:
+          <ul>
+            {{#if paymentPeriodC2b}}
+            <li><strong>Bank transfer</strong>: For “Fast pay” plan, the amount will be transferred {{#if iban}} to {{iban}}{{/if}} within {{paymentPeriodC2b}}.</li>
+            {{/if}}
+            {{#if paymentPeriodC2c}}
+            <li><strong>Bank transfer</strong>: For “Best value” plan, the amount will be transferred {{#if iban}} to {{iban}}{{/if}} within {{paymentPeriodC2c}}.</li>
+            {{/if}}
+            {{#if paymentPeriodDonation}}
+            <li><strong>Donation</strong>: The amount will be donated to {{charityName}} within {{paymentPeriodDonation}}.</li>
+            {{/if}}
+          </ul>
+          If there is an issue with your device, we will send you a new offer based on the test results.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text>Thank you for choosing us for your trade-in!</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#11EDD2">Team Valyuu</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0" padding-bottom="32px">
+      <mj-column padding="0">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> reviews</span
+              >
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://valyuu.com" title="Valyuu" width="89px" height="30px" src="{{{imagePrefix}}}/valyuu-logo.png" alt="Valyuu" padding-bottom="0"></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">Copyright ©️ {{year}}</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml> 

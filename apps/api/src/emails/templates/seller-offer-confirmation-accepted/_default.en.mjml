@@ -1,0 +1,129 @@
+<mjml lang="en">
+  <mj-head>
+    <mj-title>New offer accepted</mj-title>
+    <mj-preview>Sale number: {{saleNumber}}</mj-preview>
+    <mj-font name="DM Sans" href="https://fonts.googleapis.com/css?family=DM%20Sans" />
+    <mj-attributes>
+      <mj-text font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="#F7F7F7"></mj-section>
+      <mj-wrapper background-color="#F7F7F7"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; }
+      .nowrap { white-space: nowrap !important; }
+      html, body { height: 100%; padding: 0; margin: 0; }
+      .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="140px" height="27px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont"></mj-image>
+        <mj-text font-size="16px" align="center" font-weight="400" padding-top="0" padding-bottom="14px">Formerly known as Valyuu</mj-text>
+        <mj-text font-size="24px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">New offer accepted</mj-text>
+        <mj-text font-size="18px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">Sale number: {{saleNumber}}</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hey {{shippingFirstName}},</mj-text>
+        <mj-text>
+          Thank you for accepting the new offer of the device. Your trade-in is all set, and no further action is required from you. Below is the overview of the trade-in. 
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-left="20px" padding-right="20px" padding-bottom="0px">
+      <mj-column padding="24px 0" border-radius="10px" css-class="bordered" width="100%" background-color="white">
+        <mj-text font-weight="bold">Your trade-in {{saleNumber}}</mj-text>
+        <mj-table padding-top="0px" padding-bottom="0px" padding-left="20px" padding-right="20px">
+          <tr>
+            <td style="padding-top: 0px; padding-bottom:12px;">
+              <table style="width: 100%">
+                <tr>
+                  <td align="left">
+                    <div>{{item.name}} {{item.attributes}}</div>
+                  </td>
+                  <td
+                    align="right"
+                    style="vertical-align: top; align: right; text-align: right; font-size: 16px"
+                  >
+                    {{item.price}}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">The payment is on the way</mj-text>
+        <mj-text>
+          The payment will be processed based on your chosen method:
+          <ul>
+            {{#if iban}}
+            <li><strong>Bank transfer</strong>: The amount will be transferred to {{iban}} within {{paymentPeriod}}</li>
+            {{/if}}
+            {{#if charityName}}
+            <li><strong>Donation</strong>: The amount will be donated to {{charityName}} within {{paymentPeriod}}.</li>
+            {{/if}}
+          </ul>
+        </mj-text>
+        <mj-text>
+          If you have any questions, please don't hesitate to reply to this email. Our dedicated customer service team is here to assist you every step of the way.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="20px" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#3232FB">Team Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0" padding-bottom="32px">
+      <mj-column padding="0">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a href="https://www.trustpilot.com/review/valyuu.com" style="display: block; text-decoration: none; color: #1a1a1a">
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                  <img style="width: 24px; height: 24px; vertical-align: middle" src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png" />
+                {{/each}}
+              </span>
+              <span style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "><strong>{{trustpilot.score}}</strong>/5</span>
+              <span style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "><strong>{{trustpilot.reviews}}</strong> reviews</span>
+            </a>
+            <div style="margin-top: 8px">
+              <span style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676">powered by</span><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="100px" height="19px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont" padding-bottom="0"></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">Copyright ©️ {{year}}</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

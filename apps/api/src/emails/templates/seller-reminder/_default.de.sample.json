@@ -1,0 +1,13 @@
+{
+  "shippingFirstName": "John",
+  "saleNumber": "V230829945853",
+  "expirationDate": "5. Okt 2024",
+  "estimatedPrice": "419,00 €",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

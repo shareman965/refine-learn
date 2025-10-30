@@ -1,0 +1,11 @@
+{
+  "problem": "Probleem",
+  "paymentPeriodDays": {
+    "one": "{count} werkdag",
+    "other": "{count} werkdagen"
+  },
+  "paymentPeriodHours": {
+    "one": "{count} uur",
+    "other": "{count} uur"
+  }
+}

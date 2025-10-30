@@ -1,0 +1,18 @@
+.input-mpn-wrapper.ant-input-group-wrapper {
+  .ant-input-group-addon {
+    background-color: rgba(0, 0, 0, 0.02);
+    color: rgba(0, 0, 0, 0.88);
+    padding: 0;
+    > span {
+      width: 36px;
+      height: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+    }
+  }
+  &.ant-input-group-wrapper-disabled span {
+    cursor: not-allowed;
+  }
+}

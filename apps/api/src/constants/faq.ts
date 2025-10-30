@@ -1,0 +1,9 @@
+export enum FaqCollectionType {
+  SELLER_PLAN = 'SELLER_PLAN',
+  SELLER_MAIN = 'SELLER_MAIN',
+  BUYER_MAIN = 'BUYER_MAIN',
+  BEN_MAIN = 'BEN_MAIN',
+  BEN_PLAN = 'BEN_PLAN',
+  BEN_SUCCESS = 'BEN_SUCCESS',
+  BEN_ALL = 'BEN_ALL',
+}

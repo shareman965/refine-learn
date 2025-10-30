@@ -1,0 +1,8 @@
+export const PRODUCT_MODEL_FALLBACK_RECYCLE_THRESHOLD = 10
+
+export enum ProductModelSellerQuestionType {
+  CONDITION = 'CONDITION',
+  PROBLEM = 'PROBLEM',
+}
+
+export const RECENT_ORDERS_SALES_LOOK_BACK_MONTHS = 6

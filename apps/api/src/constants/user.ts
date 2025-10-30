@@ -1,0 +1,17 @@
+export enum UserFrom {
+  VALYUU = 'VALYUU',
+  ABNAMRO = 'ABNAMRO',
+  BUNDLES = 'BUNDLES',
+  SURFSPOT = 'SURFSPOT',
+  EWASTERACE = 'EWASTERACE',
+  BEN = 'BEN',
+  PARTNER = 'PARTNER',
+}
+
+export enum UserLifecycleStage {
+  NEW = 'NEW',
+  ACTIVE = 'ACTIVE',
+  CHURNED = 'CHURNED',
+  RESURRECTED = 'RESURRECTED',
+  NON_CONVERTED = 'NON_CONVERTED',
+}

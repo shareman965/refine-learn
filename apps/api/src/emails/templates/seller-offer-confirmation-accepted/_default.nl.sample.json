@@ -1,0 +1,22 @@
+{
+  "item": {
+    "name": "iPhone SE3 (2022)",
+    "attributes": ["256 GB"],
+    "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+    "type": "Fast pay",
+    "price": "€419.00"
+  },
+  "saleNumber": "V230829945853",
+  "confirmationDate": "5 Feb. 2024",
+  "shippingFirstName": "John",
+  "iban": "NL91ABNA0417164300",
+  "charityName": "Stichting Leergeld",
+  "paymentPeriod": "3-5 werkdagen",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

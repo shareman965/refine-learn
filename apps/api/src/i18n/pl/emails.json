@@ -1,0 +1,34 @@
+{
+  "countries": {
+    "NL": "Holandia",
+    "BE": "Belgia",
+    "DE": "Niemcy",
+    "FR": "Francja"
+  },
+  "grading": {
+    "A": "Jak nowy",
+    "B": "Bardzo dobry",
+    "C": "Dobry",
+    "D": "Drobne wady"
+  },
+  "free": "Bezpłatnie",
+  "buyerNewOrderSubject": "Dziękujemy za zamówienie. Numer zamówienia: {orderNumber}",
+  "buyerPackageReceived": "Jak oceniasz swoje doświadczenie z Prioont?",
+  "sellerNewSaleSubject": "Dziękujemy za wymianę (Numer sprzedaży {saleNumber})",
+  "sellerNewPlanTypeC2B": "Szybka płatność",
+  "sellerNewPlanTypeC2C": "Najlepsza wartość",
+  "sellerNewPlanTypeDonation": "Darowizna",
+  "sellerNewSaleAttachmentShippingLabel": "Etykieta wysyłkowa",
+  "sellerNewSaleAttachmentPaperlessCode": "Kod bezpapierowy",
+  "sellerReminderSubject": "Nie zapomnij wysłać swojego urządzenia",
+  "sellerPackageReceivedSubject": "Twoja paczka dotarła (Numer sprzedaży {saleNumber})",
+  "sellerNewOfferHasValueSubject": "Mamy nową ofertę dla Twojego urządzenia",
+  "sellerNewOfferNoValueSubject": "Przetestowaliśmy Twoje urządzenie: Następne kroki",
+  "sellerOfferConfirmationAcceptedSubject": "Nowa oferta zaakceptowana",
+  "sellerOfferConfirmationDeclinedRecycleSubject": "Twoje urządzenie zostanie poddane recyklingowi",
+  "sellerOfferConfirmationDeclinedReturnSubject": "Potwierdzenie zwrotu urządzenia",
+  "sellerOfferUpdatedHasValueSubject": "Mamy zaktualizowaną ofertę dla Twojego urządzenia",
+  "sellerOfferUpdatedNoValueSubject": "Mamy zaktualizowaną ofertę dla Twojego urządzenia",
+  "sellerDevicePaidOutSubject": "Potwierdzenie płatności (Numer sprzedaży {saleNumber})",
+  "sellerDeviceAcceptedSubject": "Twoje urządzenie wymienne zostało zaakceptowane (Numer sprzedaży {saleNumber})"
+}

@@ -1,0 +1,222 @@
+<mjml lang="en">
+  <mj-head>
+    <mj-title>We have an updated offer for your device</mj-title>
+    <mj-preview>Sale number: {{saleNumber}}</mj-preview>
+    <mj-font name="DM Sans" href="https://fonts.googleapis.com/css?family=DM%20Sans" />
+    <mj-attributes>
+      <mj-text font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="#F7F7F7"></mj-section>
+      <mj-wrapper background-color="#F7F7F7"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; } .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="140px" height="27px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont"></mj-image>
+        <mj-text font-size="24px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">We have an updated offer for your device</mj-text>
+        <mj-text font-size="18px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">Sale number: {{saleNumber}}</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hey {{shippingFirstName}},</mj-text>
+        <mj-text>
+          Since your previous trade-in offer has expired, we've prepared a new valuation based on current market conditions. Here's your updated device evaluation and offer:
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="20px" padding-bottom="0">
+      <mj-column padding="12px 0" width="100%">
+        <mj-table padding-bottom="0">
+          <tr style="margin: 0; padding: 0">
+            <td>{{saleNumber}}</td>
+            <td style="text-align: right">Inspection date: {{inspectionDate}}</td>
+          </tr>
+        </mj-table>
+        <mj-table padding-top="16px" padding-bottom="0px" padding-left="20px" padding-right="20px">
+          <tr style="border-top: 1px solid #1a1a1a">
+            <td style="padding-top: 24px; width: 102px; vertical-align: top;">
+              <span style="
+                  display: inline-block;
+                  padding: 8px;
+                  padding-top: 0;
+                  background-color: white;
+                  margin-bottom: 16px;
+                ">
+                <img src="{{{item.thumbnail}}}" style="max-height: 70px; max-width: 70px" />
+              </span>
+            </td>
+            <td style="padding-top: 24px;">
+              <table style="width: 100%">
+                <tr>
+                  <td align="left">
+                    <div><strong>{{item.name}}</strong></div>
+                    <div>{{item.attributes}}</div>
+                    <div style="
+                        border-radius: 4px;
+                        border: 1px solid #005b25;
+                        color: #005b25;
+                        display: inline-block;
+                        padding: 0px 6px;
+                        font-size: 12px;
+                        margin: 8px 0;
+                      ">
+                      {{item.type}}
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </mj-table>
+        <mj-table padding-top="0px" padding-bottom="0px" padding-left="20px" padding-right="20px">
+          <tr style="font-size: 14px; border-top: 1px solid #1A1A1A">
+            <td style="padding-top: 12px; padding-bottom: 12px; color: #1A1A1A;" valign="top">
+              Can the device be turned on and is everything working properly? {{#if item.isFunctional}}Yes{{else}}No{{/if}}
+            </td>
+          </tr>
+          {{#each item.answers}}
+            <tr style="font-size: 14px; border-top: 1px solid #c3c0d1">
+              <td style="padding-top: 12px; padding-bottom: 12px; color: #1A1A1A;" valign="top" colspan="2">
+                {{this}}
+              </td>
+            </tr>
+          {{/each}}
+          {{#if item.notes}}
+            <tr style="font-size: 14px; border-top: 1px solid #c3c0d1">
+              <td style="color: #1A1A1A; padding-top: 12px;" valign="top">
+                Notes
+              </td>
+            </tr>
+            <tr style="font-size: 14px;">
+            <td>
+              <table>
+                <tr style="font-size: 14px;">
+                  <td style="color: #1A1A1A; padding-top: 12px; color: #717171;" valign="top">
+                    {{item.notes}}
+                  </td>
+                </tr>
+              </table>
+              </td>
+            </tr>
+          {{/if}}
+        </mj-table>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="0">
+      <mj-column>
+        <mj-divider border-color="#C9C9C9" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left="20px" padding-right="20px" padding-top="40px" padding-bottom="20px">
+      <mj-column border-radius="10px" css-class="bordered" padding="24px" background-color="white">
+        <mj-text align="center">
+          Updated offer for your device:
+        </mj-text>
+        <mj-text align="center" color="#1A1A1A" font-weight="600" font-size="35px">
+          {{item.price}}
+        </mj-text>
+        <mj-text align="center">
+          <a href="{{{acceptUrl}}}" style="border-radius: 9999px; display: inline-block; background-color: #3232fb; color: white; padding: 14px 20px; font-weight: normal; font-size: 14px; line-height: 14px; text-decoration: none; margin-right: 10px;">
+            <span style="display: inline-block; vertical-align: middle">Accept</span>
+          </a>
+          <a href="{{{declineUrl}}}" style="border-radius: 9999px; display: inline-block; border: 1px solid #1A1A1A; color: #1A1A1A; padding: 14px 20px; font-weight: normal; font-size: 14px; line-height: 14px; text-decoration: none; margin-left: 10px;">
+            <span style="display: inline-block; vertical-align: middle">Decline</span>
+          </a>
+        </mj-text>
+        <mj-text align="center">
+          This offer is valid until {{expirationDate}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="20px" padding-bottom="20px">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Accept the offer</mj-text>
+        <mj-text>
+          To accept, simply click the "Accept" button above and follow the instructions in your web browser to complete the process.
+          Your payment will be processed as follows:
+          <ul style="list-style-type: disc; margin: 24px 0; padding-left: 24px;">
+            {{#if iban}}
+              <li>We will transfer the full amount to <strong>{{iban}}</strong> within {{paymentPeriod}}.</li>
+            {{/if}}
+            {{#if charityName}}
+              <li>We will process your donation to <strong>{{charityName}}</strong> within {{paymentPeriod}}.</li>
+            {{/if}}
+          </ul>
+          {{#if iban}}
+            Need to update your bank details? Simply reply to this email and we'll help you.
+          {{/if}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="20px">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Decline the offer </mj-text>
+        <mj-text>
+          We understand if our offer doesn't meet your expectations. If you choose to decline, click the "Decline" button above, and we'll return your device to your original address free of charge. Please note that no payment will be processed for declined offers.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="20px">
+      <mj-column>
+        <mj-text>
+          If you have any questions about this offer, please reply to this email. Our customer service team is here to help!
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="20px" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#3232FB">Team Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0" padding-bottom="32px">
+      <mj-column padding="0">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a href="https://www.trustpilot.com/review/valyuu.com" style="display: block; text-decoration: none; color: #1a1a1a">
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                  <img style="width: 24px; height: 24px; vertical-align: middle" src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png" />
+                {{/each}}
+              </span>
+              <span style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "><strong>{{trustpilot.score}}</strong>/5</span>
+              <span style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "><strong>{{trustpilot.reviews}}</strong> reviews</span>
+            </a>
+            <div style="margin-top: 8px">
+              <span style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676">powered by</span><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="100px" height="19px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont" padding-bottom="0"></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">© {{year}} Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

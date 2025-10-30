@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "name": "iPhone SE3 (2022)",
+      "attributes": ["256 GB"],
+      "conditionType": "CONDITION",
+      "conditions": [
+        { "question": "What is the battery capacity?", "answer": "90% or more" },
+        { "question": "How does your product look?", "answer": "The product looks like it just came out of the box." }
+      ],
+      "problems": [],
+      "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+      "type": "Snel Betaald",
+      "price": "€419.00",
+      "isFunctional": true
+    },
+    {
+      "name": "iPhone SE3 (2022)",
+      "attributes": ["256 GB"],
+      "conditionType": "PROBLEM",
+      "conditions": [],
+      "problems": ["Charging port"],
+      "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+      "type": "Best value",
+      "price": "€88.00",
+      "isFunctional": false
+    },
+    {
+      "name": "iPhone 13 Pro Max",
+      "attributes": ["1 TB"],
+      "conditionType": "PROBLEM",
+      "conditions": [],
+      "problems": ["Vibration"],
+      "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+      "type": "Snel Betaald",
+      "price": "€306.00",
+      "isFunctional": false
+    }
+  ],
+  "iban": "NL91ABNA0417164300",
+  "charityName": "Stichting Leergeld",
+  "paymentPeriodC2b": "3-5 werkdagen",
+  "paymentPeriodC2c": "14 werkdagen",
+  "paymentPeriodDonation": "14 werkdagen",
+  "saleNumber": "V230829945853",
+  "createdAt": "5 Feb 2024",
+  "isDonation": false,
+  "shippingFirstName": "John",
+  "isNL": true,
+  "isBE": false,
+  "isDE": false,
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

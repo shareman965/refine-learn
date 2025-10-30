@@ -1,0 +1,281 @@
+<mjml lang="de">
+  <mj-head>
+    <mj-title>Vielen Dank für deine Bestellung. Die Bestellnummer lautet {{orderNumber}}.</mj-title>
+    <mj-preview>Wir legen sofort los!</mj-preview>
+    <mj-font name="DM Sans" href="https://fonts.googleapis.com/css?family=DM%20Sans" />
+    <mj-attributes>
+      <mj-text font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="#F7F7F7"></mj-section>
+      <mj-wrapper background-color="#F7F7F7"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; } .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="140px" height="27px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont"></mj-image>
+        <mj-text font-size="16px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">Formerly known as Valyuu</mj-text>
+        <mj-text font-size="24px" align="center" font-weight="600" padding-top="24px" padding-bottom="14px"
+          >Vielen Dank für deine Bestellung<br />Die Bestellnummer lautet {{orderNumber}}</mj-text
+        >
+        <mj-text font-size="18px" align="center" font-weight="600">Wir legen sofort los!</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hallo {{shippingFirstName}},</mj-text>
+        <mj-text>
+          Danke vielmals für deine Bestellung! Wir wollen dir nicht länger auf die Folter spannen und sagen gleich, dass
+          etwas Besonderes auf dem Weg zu dir ist. Mach dich bereit für eine tolle Überraschung!
+        </mj-text>
+        <mj-text>
+          Wir sind gerade fleißig dabei, deine Bestellung <strong style="color: #3232fb">{{orderNumber}}</strong> zu
+          bearbeiten. Hier ist ein kurzer Überblick darüber, was dich erwartet:
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left="20px" padding-right="20px" padding-top="0" padding-bottom="0">
+      <mj-column padding="24px 0" border-radius="10px" css-class="bordered" width="100%" background-color="white">
+        <mj-table padding-bottom="0">
+          <tr style="margin: 0; padding: 0">
+            <td>{{orderNumber}}</td>
+            <td style="text-align: right">{{createdAt}}</td>
+          </tr>
+        </mj-table>
+        {{#each skuItems}}
+        <mj-table padding-top="16px" padding-bottom="24px" padding-left="20px" padding-right="20px">
+          <tr style="border-top: 1px solid #1a1a1a">
+            <td style="padding-top: 24px; width: 102px; vertical-align: top">
+              <span
+                style="
+                  display: inline-block;
+                  padding: 8px;
+                  padding-top: 0;
+                  background-color: white;
+                  margin-bottom: 16px;
+                "
+              >
+                <img src="{{{thumbnail}}}" style="max-height: 70px; max-width: 70px" />
+              </span>
+            </td>
+            <td style="padding-top: 24px">
+              <div><strong>{{name}}</strong></div>
+              <div
+                style="
+                  border-radius: 4px;
+                  border: 1px solid #005b25;
+                  color: #005b25;
+                  display: inline-block;
+                  padding: 0px 6px;
+                  font-size: 12px;
+                  margin: 8px 0;
+                "
+              >
+                {{grading}}
+              </div>
+              <div>{{attributes}}</div>
+              {{#each accessories}}
+              <div>{{this}}</div>
+              {{/each}}
+              <mj-raw>
+                <table style="width: 100%; margin: 8px 0">
+                  <tr style="width: 100%">
+                    <td style="align: left; color: #A3A3A3; font-size: 14px">Menge: 1</td>
+                    <td style="align: right; text-align: right; font-weight: bold; font-size: 16px">{{price}}</td>
+                  </tr>
+                </table>
+                <div style="width: 100%; height: 0; border-top: 1px solid #D1D1D1; margin-top: 16px; margin-bottom: 16px"><div>
+                <table style="width: 100%; margin: 8px 0">
+                  <tr style="width: 100%; font-weight: bold; font-size: 16px">
+                    <td style="align: left">+ {{warrantyName}}</td>
+                    <td style="align: right; text-align: right">{{warrantyPrice}}</td>
+                  </tr>
+                </table>
+              </mj-raw>
+            </td>
+          </tr>
+        </mj-table>
+        {{/each}}
+        {{#each accessoryItems }}
+        <mj-table padding-top="16px" padding-bottom="0" padding-left="20px" padding-right="20px">
+          <tr style="border-top: 1px solid #1a1a1a">
+            <td style="padding-top: 24px; width: 102px; vertical-align: top">
+              <span
+                style="
+                  display: inline-block;
+                  padding: 8px;
+                  padding-top: 0;
+                  background-color: white;
+                  margin-bottom: 16px;
+                "
+              >
+                <img src="{{{thumbnail}}}" style="max-height: 70px; max-width: 70px" />
+              </span>
+            </td>
+            <td style="padding-top: 24px">
+              <div><strong>{{name}}</strong></div>
+              <div style="margin-top: 8px">{{description}}</div>
+              <mj-raw>
+                <table style="width: 100%; margin: 8px 0">
+                  <tr style="width: 100%">
+                    <td style="align: left; color: #A3A3A3; font-size: 14px">Menge: {{quantity}}</td>
+                    <td style="align: right; text-align: right; font-weight: bold; font-size: 16px">{{price}}</td>
+                  </tr>
+                </table>
+              </mj-raw>
+            </td>
+          </tr>
+        </mj-table>
+        {{/each}}
+         <mj-table padding-top="16px" padding-bottom="0" padding-left="20px" padding-right="20px">
+          <tr style="border-top: 1px solid #1a1a1a">
+            <td style="padding-top: 24px">
+              <div style="font-weight: bold; margin-bottom: 4px">Gesamtbetrag</div>
+              <div style="color: #767676; font-size: 14px;">Inkl. MwSt</div>
+            </td>
+            <td style="padding-top: 24px; align: right; text-align: right; font-size: 18px; font-weight: bold">{{total}}</td>
+          </tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-divider border-color="#C9C9C9" border-width="2px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text padding-top="0">
+          Hast du deine Bestellung an einem Wochentag vor 15:00 Uhr aufgegeben? Dann wird dein Paket noch heute
+          verschickt. Andernfalls geht es am nächsten Werktag raus. Sobald das Paket unterwegs ist, benachrichtigen wir
+          dich und teilen dir eine Tracking-Nummer mit. So kannst du den Lieferstatus ganz einfach verfolgen!
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-wrapper padding-left="20px" padding-right="20px" padding-top="0" padding-bottom="0">
+      <mj-section padding="0" background-color="white" border-radius="8px">
+        <mj-column width="100%">
+          <mj-text font-weight="bold" padding-top="24px">Wir schicken dein Paket an folgende Adresse:</mj-text>
+          {{#if toPickupPoint}}
+          <mj-text padding-top="8px" padding-bottom="8px" padding-left="24px" padding-right="8px"
+            >Bringen Sie das Paket zur nächsten Abholstelle</mj-text
+          >
+          {{/if}}
+        </mj-column>
+        <mj-group width="100%">
+          <mj-column padding-right="12px">
+            <mj-text line-height="32px" padding-right="0" css-class="nobreak">
+              {{shippingFirstName}} {{shippingLastName}}<br />{{shippingAddress1}}<br />{{shippingAddress2}}<br />{{shippingCountry}}
+            </mj-text>
+          </mj-column>
+          <mj-column padding="0" vertical-align="bottom">
+            <mj-image
+              align="right"
+              width="120px"
+              padding-right="24px"
+              padding-bottom="12px"
+              src="{{{imagePrefix}}}/house.png"
+            ></mj-image>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+    <mj-section>
+      <mj-column>
+        <mj-divider border-color="#C9C9C9" border-width="2px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text padding-top="0" font-weight="bold"
+          >Falls etwas nicht in Ordnung ist, lass es uns bitte wissen. Wir möchten sicherstellen, dass du zu 100%
+          zufrieden bist!</mj-text
+        >
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text padding-top="0">
+          Hast du dich anders entschieden und möchtest deine Bestellung stornieren? Keine Sorge, solange wir das Paket
+          noch nicht verschickt haben, ist eine Stornierung möglich.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#3232FB">Dein Team Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-column padding="0" padding-bottom="32px">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{../imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> bewertungen
+              </span>
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image
+          href="https://prioont.com"
+          title="Prioont"
+          width="100px"
+          height="19px"
+          src="{{{imagePrefix}}}/prioont-logo.png"
+          alt="Prioont"
+          padding-bottom="0"
+        ></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">© {{year}} Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

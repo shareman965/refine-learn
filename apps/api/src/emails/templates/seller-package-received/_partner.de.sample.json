@@ -1,0 +1,16 @@
+{
+  "firstName": "John",
+  "paymentPeriodC2b": "3-5 Werktage",
+  "paymentPeriodC2c": "14 Werktage",
+  "paymentPeriodDonation": "14 Werktage",
+  "iban": "NL91ABNA0417164300",
+  "saleNumber": "V230829945853",
+  "charityName": "Stichting Leergeld",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+} 

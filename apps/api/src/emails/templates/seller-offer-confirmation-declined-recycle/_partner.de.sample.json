@@ -1,0 +1,19 @@
+{
+  "item": {
+    "name": "iPhone SE3 (2022)",
+    "attributes": ["256 GB"],
+    "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+    "type": "Schnellzahlung",
+    "price": "€419,00"
+  },
+  "saleNumber": "V230829945853",
+  "confirmationDate": "5. Feb. 2024",
+  "shippingFirstName": "John",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+} 

@@ -1,0 +1,265 @@
+<mjml lang="de">
+  <mj-head>
+    <mj-title>Bestätigung zur Rücksendung des Geräts</mj-title>
+    <mj-preview>Verkaufsnummer: {{saleNumber}}</mj-preview>
+    <mj-font name="Helvetica" href="https://fonts.googleapis.com/css?family=Helvetica" />
+    <mj-font name="Anton" href="https://fonts.googleapis.com/css?family=Anton" />
+    <mj-attributes>
+      <mj-text font-family="Helvetica, DM Sans, Open Sans" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="Helvetica, DM Sans, Open Sans" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="white"></mj-section>
+      <mj-wrapper background-color="white"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; } .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://valyuu.com" title="Valyuu" width="90px" height="30px" src="{{{imagePrefix}}}/valyuu-logo.png" alt="Valyuu"></mj-image>
+        <mj-text font-family="Anton, Helvetica" font-size="24px" align="center" font-weight="600" padding-top="30px" padding-bottom="8px">Bestätigung zur Rücksendung des Geräts</mj-text>
+        <mj-text font-size="18px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">Verkaufsnummer: {{saleNumber}}</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hallo {{shippingFirstName}},</mj-text>
+        <mj-text>
+          Vielen Dank, dass Sie uns mitgeteilt haben, dass Sie Ihr Gerät zurückerhalten möchten. Mit der Bestätigung der Rücksendung haben Sie sich entschieden, vom Ankauf zurückzutreten. Für das Gerät wird keine Zahlung erfolgen. Hier ist eine Übersicht Ihres Ankaufs:
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left="20px" padding-right="20px" padding-top="40px" padding-bottom="20px">
+      <mj-column padding="24px 0" border-radius="10px" css-class="bordered" width="100%" background-color="white">
+        <mj-table padding-bottom="0">
+          <tr style="margin: 0; padding: 0">
+            <td>{{saleNumber}}</td>
+            <td style="text-align: right">Bestätigungsdatum: {{confirmationDate}}</td>
+          </tr>
+        </mj-table>
+        <mj-table padding-top="16px" padding-bottom="24px" padding-left="20px" padding-right="20px">
+          <tr style="border-top: 1px solid #1a1a1a">
+            <td style="padding-top: 24px; width: 102px; vertical-align: top">
+              <span
+                style="
+                  display: inline-block;
+                  padding: 8px;
+                  padding-top: 0;
+                  background-color: white;
+                  margin-bottom: 16px;
+                "
+              >
+                <img src="{{{item.thumbnail}}}" style="max-height: 70px; max-width: 70px" />
+              </span>
+            </td>
+            <td style="padding-top: 24px">
+              <table style="width: 100%">
+                <tr>
+                  <td align="left">
+                    <div><strong>{{item.name}}</strong></div>
+                    <div>{{item.attributes}}</div>
+                    <div
+                      style="
+                        border-radius: 4px;
+                        border: 1px solid #1a1a1a;
+                        color: #1a1a1a;
+                        display: inline-block;
+                        padding: 0px 6px;
+                        font-size: 12px;
+                        margin: 8px 0;
+                      "
+                    >
+                      {{item.type}}
+                    </div>
+                  </td>
+                  <td
+                    align="right"
+                    style="vertical-align: top; align: right; text-align: right; font-weight: bold; font-size: 18px"
+                  >
+                    Zurücksenden
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </mj-table>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0px">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Ihr Gerät wird in Kürze zurückgesendet</mj-text>
+        <mj-text>
+          Wir bereiten den Rückversand Ihres Geräts vor. Sie können die Rücksendung über den folgenden Link verfolgen:
+        </mj-text>
+        <mj-text align="left">
+          <a href="{{trackingUrl}}" style="border:1px solid black; border-radius: 5px; display: inline-block; background-color: white; color: black; padding: 14px 20px; font-weight: normal; font-size: 14px; line-height: 14px; text-decoration: none;">
+            <span style="display: inline-block; vertical-align: middle">Paket verfolgen</span>
+          </a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding: 0 6px">
+            <div style="border-radius: 8px; text-align: center; padding: 16px">
+              <div
+                style="
+                  display: block;
+                  margin-top: 16px;
+                  font-weight: 600;
+                  font-size: 16px;
+                  line-height: 16px;
+                  text-align: left;
+                "
+              >
+                Wie wahrscheinlich ist es, dass Sie uns Freunden oder Familie weiterempfehlen würden?
+              </div>
+              <div style="font-size: 12px;text-align: left;line-height: 16px; margin: 16px 0" class="nobreak">
+                <span style="margin: 0 0px">0 = Sehr unwahrscheinlich, 10 = Sehr wahrscheinlich</span>
+              </div>
+              <table
+                style="
+                  width: 100%;
+                  border-spacing: 4px;
+                  font-size: 14px;
+                  line-height: 36px;
+                  vertical-align: middle;
+                "
+              >
+                <tr>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=0"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">0</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=1"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">1</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=2"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">2</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=3"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">3</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=4"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">4</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=5"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">5</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=6"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">6</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=7"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">7</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=8"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">8</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=9"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">9</a>
+                  </td>
+                  <td style="width: 9%; border: 1px solid #11EDD2; background-color: rgba(66, 185, 131, 0.1); border-radius: 2px; height: 36px;">
+                    <a href="https://form.typeform.com/to/oRfnxcNR?typeform-medium=embed-email&sale_number={{saleNumber}}#answers-06539296bd53bf54=10"
+                      style="display: inline-block; width: 100%; height: 100%; color: black; text-decoration: none">10</a>
+                  </td>
+                </tr>
+              </table>
+              <div style="font-size: 12px;text-align: left;line-height: 16px; margin: 16px 0" class="nobreak">
+                <span style="margin: 0 0px">Um Ihre Bewertung abzugeben, klicken Sie auf die gewünschte Zahl. Das Feedback-Formular öffnet sich in Ihrem Webbrowser.</span>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section padding-top="0px">
+      <mj-column>
+        <mj-text font-size="18px" font-weight="700">Ihr Feedback ist uns wichtig</mj-text>
+        <mj-text>
+          Ihre Erfahrung ist uns wichtig. Wir arbeiten kontinuierlich daran, unsere Dienstleistungen zu verbessern, und Ihre Einblicke sind dabei von unschätzbarem Wert. Wir möchten Sie zu einem 30-minütigen Interview einladen, um Ihre Gedanken und Ihr Feedback zu teilen.
+        </mj-text>
+        <mj-text align="left">
+          <a href="https://calendly.com/chiayu-v-q/user-interview-with-valyuu" style="border-radius: 5px; display: inline-block; background-color: #11EDD2; color: black; padding: 14px 20px; font-weight: normal; font-size: 14px; line-height: 14px; text-decoration: none;">
+            <span style="display: inline-block; vertical-align: middle">Sprechen Sie mit uns</span>
+          </a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="20px" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#11EDD2">Team Valyuu</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0" padding-bottom="32px">
+      <mj-column padding="0">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> Bewertungen</span
+              >
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+      <mj-image href="https://valyuu.com" title="Valyuu" width="89px" height="30px" src="{{{imagePrefix}}}/valyuu-logo.png" alt="Valyuu" padding-bottom="0"></mj-image>
+              <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">Copyright ©️ {{year}}</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml> 

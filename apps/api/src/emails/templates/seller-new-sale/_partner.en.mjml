@@ -1,0 +1,295 @@
+<mjml lang="en">
+  <mj-head>
+    <mj-title>Thank you for your trade-in</mj-title>
+    <mj-preview>Sale number {{saleNumber}}</mj-preview>
+    <mj-font name="Helvetica" href="https://fonts.googleapis.com/css?family=Helvetica" />
+    <mj-font name="Anton" href="https://fonts.googleapis.com/css?family=Anton" />
+    <mj-attributes>
+      <mj-text font-family="Helvetica, DM Sans, Open Sans" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="Helvetica, DM Sans, Open Sans" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="white"></mj-section>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; } .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image
+          href="https://valyuu.com"
+          title="Valyuu"
+          width="90px"
+          height="30px"
+          src="{{{imagePrefix}}}/valyuu-logo.png"
+          alt="Valyuu"
+        ></mj-image>
+        <mj-text
+          font-family="Anton, Helvetica"
+          font-size="24px"
+          align="center"
+          font-weight="700"
+          padding-top="24px"
+          padding-bottom="14px"
+          >Thank you for your trade-in</mj-text
+        >
+        <mj-text font-size="18px" align="center" font-weight="700" padding-top="0" padding-bottom="14px"
+          >Sale number {{saleNumber}}</mj-text
+        >
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hi {{shippingFirstName}},</mj-text>
+        <mj-text>
+          Thank you for trading in with us! Below is an overview of your trade-in(s). Please follow the shipping
+          instructions to send your devices to us within 14 days.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left="20px" padding-right="20px" padding-top="0" padding-bottom="0">
+      <mj-column padding="24px 0" border-radius="10px" css-class="bordered" width="100%" background-color="white">
+        <mj-table padding-bottom="0">
+          <tr style="margin: 0; padding: 0">
+            <td>{{saleNumber}}</td>
+            <td style="text-align: right">Submission date: {{createdAt}}</td>
+          </tr>
+        </mj-table>
+        {{#each items}}
+        <mj-table padding-top="16px" padding-bottom="24px" padding-left="20px" padding-right="20px">
+          <tr style="border-top: 1px solid #1a1a1a">
+            <td style="padding-top: 24px; width: 102px; vertical-align: top">
+              <span
+                style="
+                  display: inline-block;
+                  padding: 8px;
+                  padding-top: 0;
+                  background-color: white;
+                  margin-bottom: 16px;
+                "
+              >
+                <img src="{{{thumbnail}}}" style="max-height: 70px; max-width: 70px" />
+              </span>
+            </td>
+            <td style="padding-top: 24px">
+              <table style="width: 100%">
+                <tr>
+                  <td align="left">
+                    <div><strong>{{name}}</strong></div>
+                    <div>{{attributes}}</div>
+                    <div
+                      style="
+                        border-radius: 4px;
+                        border: 1px solid #1a1a1a;
+                        color: #1a1a1a;
+                        display: inline-block;
+                        padding: 0px 6px;
+                        font-size: 12px;
+                        margin: 8px 0;
+                      "
+                    >
+                      {{type}}
+                    </div>
+                  </td>
+                  <td
+                    align="right"
+                    style="
+                      vertical-align: top;
+                      align: right;
+                      text-align: right;
+                      font-weight: bold;
+                      font-size: 16px;
+                      white-space: nowrap;
+                    "
+                  >
+                    {{price}}
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </mj-table>
+        <mj-table border="0" cellpadding="0" cellspacing="0" width="100%">
+          <tr style="font-size: 14px">
+            <td style="padding-top: 12px; padding-bottom: 12px" valign="top">Is the product fully functional?</td>
+            <td
+              style="padding-top: 12px; padding-bottom: 12px; white-space: nowrap; word-break: keep-all"
+              align="right"
+            >
+              {{#if isFunctional}}Yes{{else}}No{{/if}}
+            </td>
+          </tr>
+          {{#each conditions}}
+          <tr style="font-size: 14px; border-top: 1px solid #c3c0d1">
+            <td style="padding-top: 12px; padding-bottom: 12px" valign="top">{{question}}</td>
+            <td style="padding-top: 12px; padding-bottom: 12px; padding-left: 8px" align="right" valign="top">
+              {{answer}}
+            </td>
+          </tr>
+          {{/each}} {{#if problems}}
+          <tr style="font-size: 14px; border-top: 1px solid #c3c0d1">
+            <td style="padding-top: 12px; padding-bottom: 12px" colspan="2" valign="top">
+              Choose any of the following situation apply to your device
+              <div>
+                {{#each problems}}
+                <span
+                  style="
+                    border: solid 1px #c3c0d1;
+                    padding: 1px 16px;
+                    border-radius: 9999px;
+                    display: inline-block;
+                    margin-top: 8px;
+                    margin-right: 6px;
+                  "
+                  >{{this}}</span
+                >
+                {{/each}}
+              </div>
+            </td>
+          </tr>
+          {{/if}}
+        </mj-table>
+        {{/each}}
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text font-weight="bold">Send your device(s) in 3 steps</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0px" padding-left="12px" padding-right="12px" border-radius="8px">
+      <mj-column width="100%">
+        <mj-text padding-top="0"><strong>1. Remove personal data</strong></mj-text>
+        <mj-text padding-top="0" padding-left="38px"
+          >Remove all passwords, PINs, and personal information.
+          <span style="font-weight: bold; color: #11edd2">Sign out of all accounts</span>, including Apple iCloud,
+          Google, Huawei, Sony, and others.</mj-text
+        >
+        <mj-text padding-top="0"><strong>2. Pack the device(s)</strong></mj-text>
+        <mj-text padding-top="0" padding-left="38px"
+          >Use a sturdy cardboard box for safe transportation. Include any accessories, ensuring everything is
+          well-protected. Follow the detailed
+          <a
+            href="https://intercom.help/valyuu-circular-service/en/articles/9707607-how-do-i-properly-and-securely-ship-my-device"
+            style="color: black"
+            >packing instructions</a
+          >
+          provided.</mj-text
+        >
+        <mj-text padding-top="0"><strong>3. Ship your package</strong></mj-text>
+        <mj-text padding-top="0" padding-left="38px"
+          >Attach the shipping label to the box. Drop off the package at your nearest drop-off point and keep the
+          receipt as proof of shipment.</mj-text
+        >
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-raw>
+        <span style="padding-left: 20px; padding-right: 20px; display: inline-block">
+          <img style="width: 100%; border-radius: 8px" src="{{{imagePrefix}}}/delivery.png" />
+        </span>
+      </mj-raw>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">What's next?</mj-text>
+        <mj-text>
+          Once we receive your package, we will assess your device and provide a final price. If the device matches the
+          condition you submitted, payment will be processed based on your chosen method:
+          <ul>
+            {{#if paymentPeriodC2b}}
+            <li><strong>Bank transfer</strong>: For “Fast pay” plan, the amount will be transferred {{#if iban}} to {{iban}}{{/if}} within {{paymentPeriodC2b}}.</li>
+            {{/if}}
+            {{#if paymentPeriodC2c}}
+            <li><strong>Bank transfer</strong>: For “Best value” plan, the amount will be transferred {{#if iban}} to {{iban}}{{/if}} within {{paymentPeriodC2c}}.</li>
+            {{/if}}
+            {{#if paymentPeriodDonation}}
+            <li><strong>Donation</strong>: The amount will be donated to {{charityName}} within {{paymentPeriodDonation}}.</li>
+            {{/if}}
+          </ul>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text padding-top="0">
+          If you have any questions, feel free to reply to this email. Please note that our offer is valid for 14 days.
+          We look forward to receiving your package soon!</mj-text
+        >
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#11EDD2">Team Valyuu</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0" padding-bottom="32px">
+      <mj-column padding="0">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> reviews</span
+              >
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image
+          href="https://valyuu.com"
+          title="Valyuu"
+          width="89px"
+          height="30px"
+          src="{{{imagePrefix}}}/valyuu-logo.png"
+          alt="Valyuu"
+          padding-bottom="0"
+        ></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">Copyright ©️ {{year}}</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml> 

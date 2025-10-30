@@ -1,0 +1,167 @@
+<mjml lang="en">
+  <mj-head>
+    <mj-title>Don't forget to send your device</mj-title>
+    <mj-preview>We haven't received your package yet.</mj-preview>
+    <mj-font name="DM Sans" href="https://fonts.googleapis.com/css?family=DM%20Sans" />
+    <mj-attributes>
+      <mj-text font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-table font-family="DM Sans, Open Sans, Helvetica" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="#F7F7F7"></mj-section>
+      <mj-wrapper background-color="#F7F7F7"></mj-wrapper>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; } .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://prioont.com" title="Prioont" width="140px" height="27px" src="{{{imagePrefix}}}/prioont-logo.png" alt="Prioont"></mj-image>
+        <mj-text font-size="16px" align="center" font-weight="400" padding-top="0" padding-bottom="14px">Formerly known as Valyuu</mj-text>
+        <mj-text font-size="24px" align="center" font-weight="600" padding-top="24px" padding-bottom="14px"
+          >Don't forget to send your device<br />
+          Sale number {{saleNumber}}</mj-text
+        >
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hi {{shippingFirstName}},</mj-text>
+        <mj-text>
+          We noticed that you recently submitted a trade-in ({{saleNumber}}), but we haven't received your trade-in device(s) yet. We would like to remind you that you can still take advantage of our attractive trade-in offer.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left="20px" padding-right="20px" padding-top="40px" padding-bottom="20px">
+      <mj-column border-radius="10px" css-class="bordered" padding="24px" background-color="white">
+        <mj-text align="center">
+          Estimated trade-in value
+        </mj-text>
+        <mj-text align="center" color="#1A1A1A" font-weight="600" font-size="35px">
+          {{estimatedPrice}}
+        </mj-text>
+        <mj-text align="center">
+          This offer is valid until {{expirationDate}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text font-weight="bold">Send your device(s) in 3 steps</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section
+        padding-top="0px"
+        padding-left="12px"
+        padding-right="12px"
+        border-radius="8px"
+      >
+        <mj-column width="100%">
+          <mj-text padding-top="0"><strong>1. Remove personal data</strong></mj-text>
+          <mj-text padding-top="0" padding-left="38px">Remove all passwords, PINs, and personal information. <span style="font-weight: bold; color: #3232fb">Sign out of all accounts</span>, including Apple iCloud, Google, Huawei, Sony, and others.</mj-text>
+          <mj-text padding-top="0"><strong>2. Pack the device(s)</strong></mj-text>
+          <mj-text padding-top="0" padding-left="38px">Use a sturdy cardboard box for safe transportation. Include any accessories, ensuring everything is well-protected. Follow the <a href="https://intercom.help/valyuu-circular-service/en/articles/9707607-how-do-i-properly-and-securely-ship-my-device" style="color:black">detailed packing</a> instructions provided.</mj-text>
+          <mj-text padding-top="0"><strong>3. Ship your package</strong></mj-text>
+          <mj-text padding-top="0" padding-left="38px">Attach the shipping label to the box. Drop off the package at your nearest drop-off point and keep the receipt as proof of shipment.</mj-text>
+        </mj-column>
+      </mj-section>
+    <mj-section padding-top="0">
+      <mj-raw>
+        <span style="padding-left: 20px; padding-right: 20px; display: inline-block">
+          <img style="width: 100%; border-radius: 8px" src="{{{imagePrefix}}}/delivery.png" />
+        </span>
+      </mj-raw>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+      <mj-text font-size="20px" font-weight="600">Need help or can’t send your device?</mj-text>
+        <mj-text>
+          Do you need more help? Please reply to this email and let us help you. We're looking forward to receiving your device(s)!
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text padding-top="0"> We understand that there may be reasons why you have not yet sent your device. To improve our service, we would appreciate it if you would fill out the following short survey:</mj-text>
+        <mj-text align="left">
+          <a href="https://form.typeform.com/to/FyJet881" style="border-radius: 99px; display: inline-block; background-color: #3232fb; color: white; padding: 14px 20px; font-weight: normal; font-size: 14px; line-height: 14px; text-decoration: none;">
+            <span style="display: inline-block; vertical-align: middle">I can't send the device</span>
+          </a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#3232FB">Team Prioont</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-column padding="0" padding-bottom="32px">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> reviews</span
+              >
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image
+          href="https://prioont.com"
+          title="Prioont"
+          width="100px"
+          height="19px"
+          src="{{{imagePrefix}}}/prioont-logo.png"
+          alt="Prioont"
+          padding-bottom="0"
+        ></mj-image>
+              <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">Copyright ©️ {{year}}</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

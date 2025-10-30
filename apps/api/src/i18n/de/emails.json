@@ -1,0 +1,34 @@
+{
+  "countries": {
+    "NL": "Die Niederlande",
+    "BE": "Belgien",
+    "DE": "Deutschland",
+    "FR": "Frankreich"
+  },
+  "grading": {
+    "A": "Wie neu",
+    "B": "Sehr gut",
+    "C": "Gut",
+    "D": "Kleine Mängel"
+  },
+  "free": "Kostenlos",
+  "buyerNewOrderSubject": "Dank für deine Bestellung. Die Bestellnummer lautet {orderNumber}",
+  "buyerPackageReceived": "Wie war deine Erfahrung mit Prioont?",
+  "sellerNewSaleSubject": "Vielen Dank für Ihre Inzahlunggabe (Verkaufsnummer {saleNumber})",
+  "sellerNewPlanTypeC2B": "Schnelle Bezahlung",
+  "sellerNewPlanTypeC2C": "Bester Wert",
+  "sellerNewPlanTypeDonation": "Spende",
+  "sellerNewSaleAttachmentShippingLabel": "Versandetikett",
+  "sellerNewSaleAttachmentPaperlessCode": "Digitaler Code",
+  "sellerReminderSubject": "Vergessen Sie nicht, Ihr Gerät zu versenden",
+  "sellerPackageReceivedSubject": "Dein Paket ist angekommen (Verkaufsnummer {saleNumber})",
+  "sellerNewOfferHasValueSubject": "Wir haben ein neues Angebot für Ihr Gerät",
+  "sellerNewOfferNoValueSubject": "Wir haben Ihr Gerät geprüft: Nächste Schritte",
+  "sellerOfferConfirmationAcceptedSubject": "Neues Angebot angenommen",
+  "sellerOfferConfirmationDeclinedRecycleSubject": "Ihr Gerät wird recycelt",
+  "sellerOfferConfirmationDeclinedReturnSubject": "Bestätigung der Geräterücksendung",
+  "sellerOfferUpdatedHasValueSubject": "Wir haben ein aktualisiertes Angebot für Ihr Gerät",
+  "sellerOfferUpdatedNoValueSubject": "Wir haben ein aktualisiertes Angebot für Ihr Gerät",
+  "sellerDevicePaidOutSubject": "Zahlungsbestätigung (Verkaufsnummer {saleNumber})",
+  "sellerDeviceAcceptedSubject": "Ihr Gerät wurde akzeptiert (Verkaufsnummer {saleNumber})"
+}

@@ -1,0 +1,20 @@
+{
+  "firstName": "John",
+  "paymentPeriodC2b": "3-5 business days",
+  "paymentPeriodC2c": "14 business days",
+  "paymentPeriodDonation": "14 business days",
+  "item": {
+    "name": "iPhone SE3 (2022) 256 GB",
+    "price": "€419.00"
+  },
+  "saleNumber": "V230829945853",
+  "iban": "NL91ABNA0417164300",
+  "charityName": "Stichting Leergeld",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

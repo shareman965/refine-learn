@@ -1,0 +1,28 @@
+{
+  "recycleUrl": "https://staging.prioont.com/en/sell/no-value-confirmation?offerId=93a40b88-4bcc-4bf9-85fa-4ebc6cdc09d2&authToken=alreadyAccepted&operation=recycle",
+  "returnUrl": "https://staging.prioont.com/en/sell/no-value-confirmation?offerId=93a40b88-4bcc-4bf9-85fa-4ebc6cdc09d2&authToken=alreadyAccepted&operation=return",
+  "item": {
+    "name": "iPhone SE3 (2022)",
+    "attributes": ["256 GB"],
+    "answers": [
+      "Battery capacity: 90% or more",
+      "Condition: The product looks like it just came out of the box."
+    ],
+    "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+    "type": "Fast pay",
+    "price": "€0",
+    "initialPrice": "€400.00",
+    "isFunctional": true,
+    "notes" : "Heavy user marks on back"
+  },
+  "saleNumber": "V230829945853",
+  "inspectionDate": "5 Feb 2024",
+  "shippingFirstName": "John",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+} 

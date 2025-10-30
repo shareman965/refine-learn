@@ -1,0 +1,159 @@
+<mjml lang="nl">
+  <mj-head>
+    <mj-title>Vergeet niet je product op te sturen</mj-title>
+    <mj-preview>We hebben nog geen pakketje van je ontvangen.</mj-preview>
+    <mj-font name="Helvetica" href="https://fonts.googleapis.com/css?family=Helvetica" />
+    <mj-font name="Anton" href="https://fonts.googleapis.com/css?family=Anton" />
+    <mj-attributes>
+    <mj-text font-family="Helvetica, DM Sans, Open Sans" color="#1A1A1A" font-size="16px" line-height="24px" />
+    <mj-table font-family="Helvetica, DM Sans, Open Sans" color="#1A1A1A" font-size="16px" line-height="24px" />
+      <mj-section background-color="white"></mj-section>
+    </mj-attributes>
+    <mj-style>
+      .nobreak { word-break: keep-all !important; } .nowrap { white-space: nowrap !important; } html, body { height:
+      100%; padding: 0; margin: 0; } .bordered { border: 1px solid #1A1A1A; border-radius: 10px; }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="white" width="600px">
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://valyuu.com" title="Valyuu" width="90px" height="30px" src="{{{imagePrefix}}}/valyuu-logo.png" alt="Valyuu"></mj-image>
+        <mj-text font-family="Anton, Helvetica" font-size="24px" align="center" font-weight="600" padding-top="24px" padding-bottom="14px"
+          >Vergeet niet je product op te sturen</mj-text>
+        <mj-text font-size="18px" align="center" font-weight="600" padding-top="0" padding-bottom="14px">Verkoopnummer {{saleNumber}}</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-bottom="0">
+      <mj-column>
+        <mj-text font-size="20px" font-weight="600">Hi {{shippingFirstName}},</mj-text>
+        <mj-text>
+          We zien dat je onlangs een inruil ({{saleNumber}}) hebt ingediend, maar we hebben jouw inruilproduct(en) nog niet ontvangen. We willen je eraan herinneren dat je nog steeds gebruik kunt maken van ons aantrekkelijke inruilaanbod.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-left="20px" padding-right="20px" padding-top="40px" padding-bottom="20px">
+      <mj-column border-radius="10px" css-class="bordered" padding="24px" background-color="white">
+        <mj-text align="center">
+          Geschatte inruilwaarde
+        </mj-text>
+        <mj-text font-family="Anton, Helvetica" align="center" color="#1A1A1A" font-weight="600" font-size="35px">
+          {{estimatedPrice}}
+        </mj-text>
+        <mj-text align="center">
+          Dit bod is geldig tot {{expirationDate}}
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-text font-weight="bold">Verstuur je product(en) in 3 stappen</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section
+        padding-top="0px"
+        padding-left="12px"
+        padding-right="12px"
+        border-radius="8px"
+      >
+        <mj-column width="100%">
+          <mj-text padding-top="0"><strong>1. Verwijder persoonlijke gegevens</strong></mj-text>
+          <mj-text padding-top="0" padding-left="38px">Verwijder alle wachtwoorden, pincodes en persoonlijke informatie. <span style="font-weight: bold; color: #11EDD2">Meld je af bij alle accounts</span>, waaronder Apple iCloud, Google, Huawei en Sony.</mj-text>
+          <mj-text padding-top="0"><strong>2. Verpak het product</strong></mj-text>
+          <mj-text padding-top="0" padding-left="38px">Gebruik een stevige kartonnen doos voor veilig transport. Neem alle accessoires mee en zorg ervoor dat alles goed beschermd is. Volg de gedetailleerde <a href="https://intercom.help/valyuu-circular-service/nl/articles/9707607-how-do-i-properly-and-securely-ship-my-device" style="color:black">verpakkingsinstructies</a></mj-text>
+          <mj-text padding-top="0"><strong>3. Verzend het pakket</strong></mj-text>
+          <mj-text padding-top="0" padding-left="38px">Bevestig het verzendlabel aan de doos. Lever het pakket in bij het dichtstbijzijnde afgiftepunt en bewaar het ontvangstbewijs als bewijs van verzending.</mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-raw>
+        <span style="padding-left: 20px; padding-right: 20px; display: inline-block">
+          <img style="width: 100%; border-radius: 8px" src="{{{imagePrefix}}}/delivery.png" />
+        </span>
+      </mj-raw>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+      <mj-text font-size="20px" font-weight="600">Heb je hulp nodig of kun je je product niet opsturen?</mj-text>
+        <mj-text>
+          Heb je meer hulp nodig? Beantwoord deze e-mail en laat ons je helpen. We kijken ernaar uit om je product(en) te ontvangen!
+
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0">
+      <mj-column>
+        <mj-text padding-top="0">We begrijpen dat er redenen kunnen zijn waarom je je product(en) nog niet hebt opgestuurd. Om onze service te verbeteren, zouden we het op prijs stellen als je de volgende korte enquête wilt invullen:</mj-text>
+        <mj-text align="left">
+          <a href="https://form.typeform.com/to/JNilYkpo" style="border-radius: 5px; display: inline-block; background-color: #11EDD2; color: black; padding: 14px 20px; font-weight: normal; font-size: 14px; line-height: 14px; text-decoration: none;">
+            <span style="display: inline-block; vertical-align: middle">Ik kan het product niet verzenden</span>
+          </a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding-top="0" padding-bottom="48px">
+      <mj-column>
+        <mj-text padding-top="0" font-size="18px" font-weight="600" color="#11EDD2">Team Valyuu</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0" padding-bottom="32px">
+      <mj-column padding="0">
+        <mj-divider padding-top="0" padding-bottom="0" border-color="#D1D1D1" border-width="1px"></mj-divider>
+      </mj-column>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-raw>
+        <tr align="center" style="color: #1a1a1a">
+          <td style="padding-top: 12px">
+            <a
+              href="https://www.trustpilot.com/review/valyuu.com"
+              style="display: block; text-decoration: none; color: #1a1a1a"
+            >
+              <span style="display: inline-block; line-height: 24px; margin-right: 12px">
+                {{#each trustpilot.stars}}
+                <img
+                  style="width: 24px; height: 24px; vertical-align: middle"
+                  src="{{{...imagePrefix}}}/trustpilot-{{{this}}}.png"
+                />
+                {{/each}}
+              </span>
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 20px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                "
+                ><strong>{{trustpilot.score}}</strong>/5</span
+              >
+              <span
+                style="
+                  display: inline-block;
+                  font-size: 16px;
+                  line-height: 24px;
+                  vertical-align: middle;
+                  margin-right: 12px;
+                  text-decoration: underline;
+                "
+                ><strong>{{trustpilot.reviews}}</strong> reviews</span
+              >
+            </a>
+            <div style="margin-top: 8px">
+              <span
+                style="line-height: 24px; vertical-align: middle; font-size: 12px; margin-right: 8px; color: #767676"
+                >powered by</span
+              ><img style="width: 92px; height: 24px; vertical-align: middle" src="{{{imagePrefix}}}/trustpilot.png" />
+            </div>
+          </td>
+        </tr>
+      </mj-raw>
+    </mj-section>
+    <mj-section>
+      <mj-column>
+        <mj-image href="https://valyuu.com" title="Valyuu" width="89px" height="30px" src="{{{imagePrefix}}}/valyuu-logo.png" alt="Valyuu" padding-bottom="0"></mj-image>
+        <mj-text align="center" font-size="12px" color="#A1A1A1" padding-bottom="24px">Copyright ©️ {{year}}</mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>

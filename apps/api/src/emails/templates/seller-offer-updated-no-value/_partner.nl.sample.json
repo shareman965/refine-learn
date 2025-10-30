@@ -1,0 +1,27 @@
+{
+  "recycleUrl": "https://staging.prioont.com/en/sell/offer-confirmation?offerId=93a40b88-4bcc-4bf9-85fa-4ebc6cdc09d2&authToken=alreadyAccepted&operation=recycle&_vercel_share=qOphg6hPi2hu87SABqx8gveGTXP4DAts",
+  "returnUrl": "https://staging.prioont.com/en/sell/offer-confirmation?offerId=93a40b88-4bcc-4bf9-85fa-4ebc6cdc09d2&authToken=alreadyAccepted&operation=return&_vercel_share=qOphg6hPi2hu87SABqx8gveGTXP4DAts",
+  "item": {
+    "name": "iPhone SE3 (2022)",
+    "attributes": ["256 GB"],
+    "answers": [
+      "Batterijcapaciteit: 90% of meer",
+      "Conditie: Het product ziet eruit alsof het net uit de verpakking is gehaald."
+    ],
+    "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+    "type": "Snel Betaald",
+    "price": "€0",
+    "isFunctional": true,
+    "notes" : "Zware gebruikerssporen op de achterkant"
+  },
+  "saleNumber": "V230829945853",
+  "inspectionDate": "5 feb 2024",
+  "shippingFirstName": "John",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "countries": {
+    "NL": "Nederland",
+    "BE": "België",
+    "DE": "Duitsland",
+    "FR": "Frankrijk"
+  },
+  "grading": {
+    "A": "Als Nieuw",
+    "B": "Zeer Goed",
+    "C": "Goed",
+    "D": "Kleine gebreken"
+  },
+  "free": "Gratis",
+  "buyerNewOrderSubject": "Bedankt voor je bestelling met bestelnummer {orderNumber}",
+  "buyerPackageReceived": "Hoe was jouw ervaring met Prioont?",
+  "sellerNewSaleSubject": "Bedankt voor je inruil (Verkoopnummer {saleNumber})",
+  "sellerNewPlanTypeC2B": "Snel betaald",
+  "sellerNewPlanTypeC2C": "Beste prijs",
+  "sellerNewPlanTypeDonation": "Donatie",
+  "sellerNewSaleAttachmentShippingLabel": "Verzendlabel",
+  "sellerNewSaleAttachmentPaperlessCode": "Digitale code",
+  "sellerReminderSubject": "Vergeet niet je product op te sturen",
+  "sellerPackageReceivedSubject": "Je pakket is aangekomen (Verkoopnummer {saleNumber})",
+  "sellerNewOfferHasValueSubject": "We hebben een nieuw aanbod voor jouw apparaat",
+  "sellerNewOfferNoValueSubject": "We hebben je apparaat getest: Volgende stappen",
+  "sellerOfferConfirmationAcceptedSubject": "Nieuw aanbod geaccepteerd",
+  "sellerOfferConfirmationDeclinedRecycleSubject": "Je apparaat wordt gerecycled",
+  "sellerOfferConfirmationDeclinedReturnSubject": "Bevestiging apparaat retour",
+  "sellerOfferUpdatedHasValueSubject": "We hebben een bijgewerkt aanbod voor je toestel",
+  "sellerOfferUpdatedNoValueSubject": "We hebben een bijgewerkt aanbod voor je toestel",
+  "sellerDevicePaidOutSubject": "Bevestiging van betaling (Verkoopnummer {saleNumber})",
+  "sellerDeviceAcceptedSubject": "Je inruiltoestel is geaccepteerd (Verkoopnummer {saleNumber})"
+}

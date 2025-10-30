@@ -1,0 +1,41 @@
+{
+  "skuItems": [
+    {
+      "id": "890dcce3-0302-4f33-9a49-e8e3d933d2a8",
+      "price": "€659",
+      "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png",
+      "warrantyName": "1-year extended warranty",
+      "warrantyPrice": "€14.95",
+      "name": "iPhone 13",
+      "attributes": "Red | QWERTY | 256 GB",
+      "grading": "Good",
+      "accessories": []
+    }
+  ],
+  "accessoryItems": [
+    {
+      "id": "f20e9a5e-2237-43ac-8942-431cfcc23566",
+      "price": "€20",
+      "quantity": 1,
+      "name": "Dummy Accessory Product",
+      "description": "Black",
+      "thumbnail": "http://res.cloudinary.com/drdngwlot/image/upload/c_pad,h_100,w_100/v1/backend/valyuu.png"
+    }
+  ],
+  "orderNumber": "A240212275175",
+  "createdAt": "12 Feb 2024, 01:20:52",
+  "total": "€693.95",
+  "toPickupPoint": false,
+  "shippingFirstName": "John",
+  "shippingLastName": "Doe",
+  "shippingAddress1": "Oranjestraat 173",
+  "shippingAddress2": "4112 JE Beusichem",
+  "shippingCountry": "The Netherlands",
+  "year": 2025,
+  "imagePrefix": "http://res.cloudinary.com/drdngwlot/image/upload/v1/backend/email",
+  "trustpilot": {
+    "score": 4.8,
+    "reviews": 239,
+    "stars": ["full", "full", "full", "full", "half"]
+  }
+}

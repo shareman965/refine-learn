@@ -1,0 +1,34 @@
+{
+  "countries": {
+    "NL": "The Netherlands",
+    "BE": "Belgium",
+    "DE": "Germany",
+    "FR": "France"
+  },
+  "grading": {
+    "A": "Like New",
+    "B": "Very Good",
+    "C": "Good",
+    "D": "Minor flaws"
+  },
+  "free": "Free",
+  "buyerNewOrderSubject": "Thanks for your order. Your order number is {orderNumber}",
+  "buyerPackageReceived": "How was your experience with Prioont?",
+  "sellerNewSaleSubject": "Thank you for your trade-in (Sale number {saleNumber})",
+  "sellerNewPlanTypeC2B": "Fast pay",
+  "sellerNewPlanTypeC2C": "Best value",
+  "sellerNewPlanTypeDonation": "Donation",
+  "sellerNewSaleAttachmentShippingLabel": "Shipping Label",
+  "sellerNewSaleAttachmentPaperlessCode": "Paperless Code",
+  "sellerReminderSubject": "Don't forget to send your device",
+  "sellerPackageReceivedSubject": "Your package has arrived (Sale number {saleNumber})",
+  "sellerNewOfferHasValueSubject": "We have a new offer for your device",
+  "sellerNewOfferNoValueSubject": "We've tested your device: Next steps",
+  "sellerOfferConfirmationAcceptedSubject": "New offer accepted",
+  "sellerOfferConfirmationDeclinedRecycleSubject": "Your device will be recycled",
+  "sellerOfferConfirmationDeclinedReturnSubject": "Device return confirmation",
+  "sellerOfferUpdatedHasValueSubject": "We have an updated offer for your device",
+  "sellerOfferUpdatedNoValueSubject": "We have an updated offer for your device",
+  "sellerDevicePaidOutSubject": "Payment confirmation (Sale number {saleNumber})",
+  "sellerDeviceAcceptedSubject": "Your trade-in device has been accepted (Sale number {saleNumber})"
+}

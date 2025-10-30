@@ -1,0 +1,15 @@
+{
+  "problem": "Problem",
+  "paymentPeriodDays": {
+    "one": "{count} dzień roboczy",
+    "few": "{count} dni robocze",
+    "many": "{count} dni roboczych",
+    "other": "{count} dni roboczych"
+  },
+  "paymentPeriodHours": {
+    "one": "{count} godzina",
+    "few": "{count} godziny",
+    "many": "{count} godzin",
+    "other": "{count} godzin"
+  }
+}

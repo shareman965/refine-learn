@@ -1,0 +1,7 @@
+# Add files here to ignore them from prettier formatting
+dist
+.turbo
+node_modules
+pnpm-lock.yaml
+.DS_Store
+.prettierrc
